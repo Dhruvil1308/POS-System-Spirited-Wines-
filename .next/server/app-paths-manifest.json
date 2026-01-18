@@ -1,0 +1,15 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/admin/categories/page": "app/admin/categories/page.js",
+  "/admin/customers/page": "app/admin/customers/page.js",
+  "/admin/login/page": "app/admin/login/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/admin/products/page": "app/admin/products/page.js",
+  "/admin/promotions/page": "app/admin/promotions/page.js",
+  "/admin/purchase-orders/page": "app/admin/purchase-orders/page.js",
+  "/admin/sales/page": "app/admin/sales/page.js",
+  "/admin/suppliers/page": "app/admin/suppliers/page.js",
+  "/admin/users/page": "app/admin/users/page.js",
+  "/page": "app/page.js"
+}

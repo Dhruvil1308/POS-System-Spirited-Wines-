@@ -1,0 +1,100 @@
+[00:00:01.900] Server  LOG     ✓ Ready in 1188ms
+[00:00:02.883] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:08.014] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:11:16.291] Browser ERROR   Failed to parse stats JSON: {}
+[00:11:16.291] Browser ERROR   Stats request failed undefined
+[00:11:16.574] Browser ERROR   Failed to parse stats JSON: {}
+[00:11:16.574] Browser ERROR   Stats request failed undefined
+[00:17:12.620] Server  LOG     ✓ Compiled in 149ms
+[00:17:19.380] Server  LOG     ✓ Compiled in 188ms
+[00:19:54.055] Server  LOG     ✓ Compiled in 160ms
+[00:23:23.199] Server  LOG     ✓ Compiled in 127ms
+[00:24:09.557] Server  LOG     ✓ Compiled in 167ms
+[00:25:37.601] Browser ERROR   Failed to parse stats JSON: {}
+[00:25:37.601] Browser ERROR   Stats request failed undefined
+[00:25:37.852] Browser ERROR   Failed to parse stats JSON: {}
+[00:25:37.852] Browser ERROR   Stats request failed undefined
+[00:26:48.213] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[00:26:48.512] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[00:27:06.197] Browser ERROR   Failed to parse stats JSON: {}
+[00:27:06.197] Browser ERROR   Stats request failed undefined
+[00:27:06.512] Browser ERROR   Failed to parse stats JSON: {}
+[00:27:06.512] Browser ERROR   Stats request failed undefined
+[00:27:08.165] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[00:27:08.392] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[00:27:17.060] Server  LOG     ✓ Compiled in 131ms
+[00:28:45.281] Browser ERROR   Failed to parse stats JSON: {}
+[00:28:45.281] Browser ERROR   Stats request failed undefined
+[00:28:45.541] Browser ERROR   Failed to parse stats JSON: {}
+[00:28:45.541] Browser ERROR   Stats request failed undefined
+[00:30:31.213] Server  LOG     ✓ Compiled in 116ms
+[00:34:19.637] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:34:32.515] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[00:34:32.765] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[00:35:04.207] Browser ERROR   Stats request failed Forbidden
+[00:35:04.472] Browser ERROR   Stats request failed Forbidden
+[00:40:01.691] Server  LOG     ✓ Compiled in 133ms
+[00:46:39.255] Browser ERROR   Stats request failed Forbidden
+[00:46:39.487] Browser ERROR   Stats request failed Forbidden
+[00:47:57.463] Server  LOG     ✓ Compiled in 161ms
+[00:49:22.331] Server  LOG     ✓ Compiled in 200ms
+[00:49:33.040] Server  LOG     ✓ Compiled in 131ms
+[00:50:24.975] Server  LOG     ✓ Compiled in 273ms
+[00:52:12.549] Browser ERROR   Access denied: User is not an admin CASHIER
+[00:52:12.549] Browser ERROR   Products fetch failed: Forbidden
+[00:52:12.812] Browser ERROR   Products fetch failed: Forbidden
+[00:52:12.938] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[00:52:13.199] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[00:54:54.249] Server  LOG     ✓ Compiled in 128ms
+[00:55:02.632] Server  LOG     ✓ Compiled in 127ms
+[00:55:58.541] Browser ERROR   Access denied: User is not an admin CASHIER
+[00:55:58.775] Browser ERROR   Access denied: User is not an admin CASHIER
+[00:55:58.925] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[00:55:59.193] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[00:56:27.524] Server  LOG     ✓ Compiled in 130ms
+[00:56:34.382] Server  LOG     ✓ Compiled in 121ms
+[00:56:49.132] Server  LOG     ✓ Compiled in 132ms
+[00:57:06.854] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[00:57:07.095] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[00:57:09.228] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[00:57:09.478] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[00:57:10.511] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[00:57:10.746] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[00:57:12.028] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[00:57:12.312] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[00:57:13.444] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[00:57:13.710] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[00:57:15.079] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[00:57:15.329] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[00:57:16.501] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[00:57:17.135] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[00:57:33.946] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[00:57:34.213] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[00:58:20.507] Server  LOG     ✓ Compiled in 233ms
+[00:58:27.124] Server  LOG     ✓ Compiled in 190ms
+[00:58:34.184] Server  LOG     ✓ Compiled in 274ms
+[00:58:57.682] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[00:58:57.913] Browser WARN    No target found. Make sure the element you're trying to animate is accessible before creating your animation.
+[01:05:46.110] Server  LOG     ✓ Compiled in 144ms
+[01:05:58.701] Server  LOG     ✓ Compiled in 136ms
+[01:06:58.587] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:11:04.766] Server  LOG     ✓ Compiled in 526ms
+[01:11:15.257] Server  LOG     ✓ Compiled in 160ms
+[01:11:22.232] Server  LOG     ✓ Compiled in 205ms
+[01:11:30.112] Server  LOG     ✓ Compiled in 102ms
+[01:11:40.462] Server  LOG     ✓ Compiled in 167ms
+[01:12:13.658] Server  LOG     ✓ Compiled in 282ms
+[01:12:19.953] Server  LOG     ✓ Compiled in 139ms
+[01:12:27.381] Server  LOG     ✓ Compiled in 176ms
+[01:12:36.235] Server  LOG     ✓ Compiled in 153ms
+[01:12:42.948] Server  LOG     ✓ Compiled in 123ms
+[01:12:54.767] Server  LOG     ✓ Compiled in 155ms
+[01:13:06.700] Server  LOG     ✓ Compiled in 187ms
+[01:14:49.021] Server  LOG     ✓ Compiled in 531ms
+[01:15:28.688] Server  LOG     ✓ Compiled in 272ms
+[01:17:04.138] Server  LOG     ✓ Compiled in 138ms
+[01:17:10.673] Server  LOG     ✓ Compiled in 101ms
+[01:17:37.936] Server  LOG     ✓ Compiled in 149ms
+[01:17:45.312] Server  LOG     ✓ Compiled in 163ms
+[01:18:04.954] Server  LOG     ✓ Compiled in 135ms
+[01:26:26.092] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold

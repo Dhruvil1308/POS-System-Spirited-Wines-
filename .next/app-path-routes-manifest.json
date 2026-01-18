@@ -1,0 +1,15 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/admin/categories/page": "/admin/categories",
+  "/admin/customers/page": "/admin/customers",
+  "/admin/login/page": "/admin/login",
+  "/admin/page": "/admin",
+  "/admin/products/page": "/admin/products",
+  "/admin/promotions/page": "/admin/promotions",
+  "/admin/purchase-orders/page": "/admin/purchase-orders",
+  "/admin/sales/page": "/admin/sales",
+  "/admin/suppliers/page": "/admin/suppliers",
+  "/admin/users/page": "/admin/users",
+  "/page": "/"
+}
